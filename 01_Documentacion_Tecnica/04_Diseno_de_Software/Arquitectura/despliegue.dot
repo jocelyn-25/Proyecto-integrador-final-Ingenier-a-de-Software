@@ -1,0 +1,1 @@
+digraph G{rankdir=LR;node[shape=box,fontname="Arial",style=rounded];edge[fontname="Arial",fontsize=10];subgraph cluster_0{label="Equipo local";fontname="Arial";J[label="JVM\nplataforma.jar"];F[label="datos/*.csv",shape=folder];J->F;}U[label="Usuario",shape=ellipse];U->J[label="consola"];}

@@ -1,0 +1,12 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+[*] --> Activo : inscripción
+Activo --> BajaTemporal : solicitar baja
+BajaTemporal --> Activo : reingresar
+Activo --> BajaDefinitiva : baja definitiva
+BajaTemporal --> BajaDefinitiva : baja definitiva
+Activo --> Egresado : [créditos completos]
+Egresado --> [*]
+BajaDefinitiva --> [*]
+@enduml

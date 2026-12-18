@@ -1,0 +1,23 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+actor Alumno
+participant Menu
+participant ProxyConsultas as P
+participant ServicioConsultas as S
+participant RepositorioAlumnos as R
+participant "a:Alumno" as A
+Alumno -> Menu : elegir promedio
+Menu -> P : consultarPromedio(sesion, matricula)
+alt autorizado
+ P -> S : consultarPromedio(sesion, matricula)
+ S -> R : buscar(matricula)
+ R --> S : a
+ S -> A : calcularPromedio()
+ A --> S : promedio
+ S --> P : promedio
+ P --> Menu : promedio
+else no autorizado
+ P --> Menu : acceso denegado
+end
+@enduml

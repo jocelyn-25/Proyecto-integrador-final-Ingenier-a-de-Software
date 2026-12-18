@@ -1,0 +1,16 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+rectangle "Presentación (consola)" as P
+rectangle "Seguridad" as S
+rectangle "Servicios" as N
+rectangle "Dominio" as M
+rectangle "Persistencia" as R
+folder "Archivos CSV" as C
+P --> S
+P --> N
+N --> S
+N --> M
+N --> R
+R --> C
+@enduml

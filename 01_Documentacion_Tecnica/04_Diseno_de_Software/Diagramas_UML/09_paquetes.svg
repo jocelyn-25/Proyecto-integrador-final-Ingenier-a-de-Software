@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="606.1458px" preserveAspectRatio="none" style="width:260px;height:606px;" version="1.1" viewBox="0 0 260 606" width="260.1042px" zoomAndPan="magnify"><defs/><g><polygon fill="#FFFFFF" points="49.8438,9.1667,160.9896,9.1667,169.0104,35.4515,177.0313,35.4515,177.0313,70.9029,49.8438,70.9029,49.8438,9.1667" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="49.8438" x2="169.0104" y1="35.4515" y2="35.4515"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104.2708" x="54.4271" y="26.9987">presentacion</text><polygon fill="#FFFFFF" points="6.875,270.4167,93.9583,270.4167,101.9792,296.7015,110,296.7015,110,332.1529,6.875,332.1529,6.875,270.4167" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="6.875" x2="101.9792" y1="296.7015" y2="296.7015"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="80.2083" x="11.4583" y="288.2487">seguridad</text><polygon fill="#FFFFFF" points="122.0312,139.7917,201.0938,139.7917,209.1146,166.0765,217.1354,166.0765,217.1354,201.5279,122.0312,201.5279,122.0312,139.7917" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="122.0312" x2="209.1146" y1="166.0765" y2="166.0765"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="72.1875" x="126.6146" y="157.6237">servicios</text><polygon fill="#FFFFFF" points="147.2396,531.6667,219.4271,531.6667,227.4479,557.9515,235.4687,557.9515,235.4687,593.4029,147.2396,593.4029,147.2396,531.6667" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="147.2396" x2="227.4479" y1="557.9515" y2="557.9515"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65.3125" x="151.8229" y="549.4987">dominio</text><polygon fill="#FFFFFF" points="70.4688,401.0417,174.7396,401.0417,182.7604,427.3265,190.7813,427.3265,190.7813,462.7779,70.4688,462.7779,70.4688,401.0417" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="70.4688" x2="182.7604" y1="427.3265" y2="427.3265"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="97.3958" x="75.0521" y="418.8737">persistencia</text><!--MD5=[16b51f04067947f64af62f9bbb4a7b25]
+link presentacion to seguridad--><path d="M107.0208,71.4656 C96.8115,119.5104 76.9312,213.1365 66.0344,264.4469 " fill="none" id="presentacion-&gt;seguridad" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="64.8083,270.1875,71.4125,261.0365,65.9853,264.5805,62.4413,259.1534,64.8083,270.1875" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[e801ce8de8fd33209e01d2c743270140]
+link presentacion to servicios--><path d="M126.6031,71.3396 C134.8417,90.1656 145.4865,114.5031 154.126,134.2458 " fill="none" id="presentacion-&gt;servicios" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="156.4979,139.6885,156.534,128.4034,154.1878,134.4458,148.1455,132.0996,156.4979,139.6885" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[f3c6caef001d0f7313928d30cd1528a2]
+link seguridad to persistencia--><path d="M75.3615,332.5896 C85.949,351.4156 99.6417,375.7531 110.7448,395.4958 " fill="none" id="seguridad-&gt;persistencia" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="113.8042,400.9385,112.7308,389.7046,110.9899,395.9482,104.7463,394.2073,113.8042,400.9385" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[fc3b147f87d2ff5aa9d7098354fa2c82]
+link servicios to seguridad--><path d="M143.5271,201.9646 C126.9469,221.1115 105.4167,245.9646 88.1719,265.8792 " fill="none" id="servicios-&gt;seguridad" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="84.3333,270.3135,94.544,265.5076,88.0793,265.9787,87.6082,259.514,84.3333,270.3135" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[775eab05dd817d93c69bfc0cf71242b1]
+link servicios to dominio--><path d="M178.624,201.9417 C193.4052,254.6271 220.2062,367.1823 210.8333,462.9167 C208.7708,483.9885 204.2792,507.249 200.1313,525.8688 " fill="none" id="servicios-&gt;dominio" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="198.8594,531.4948,205.6016,522.4451,200.1213,525.9063,196.66,520.426,198.8594,531.4948" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[c7b3813497c720a2aaabfa5d518cf264]
+link servicios to persistencia--><path d="M165.0344,202.0906 C157.8042,250.1354 143.7219,343.7615 136.0104,395.0719 " fill="none" id="servicios-&gt;persistencia" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="135.1396,400.8125,141.2006,391.2931,135.9887,395.1466,132.1352,389.9346,135.1396,400.8125" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[b7d3902979234b63b7ac0af518a4179b]
+link persistencia to dominio--><path d="M144.8677,463.2146 C153.7708,482.0406 165.2865,506.3781 174.6365,526.1208 " fill="none" id="persistencia-&gt;dominio" style="stroke: #A80036; stroke-width: 1.1458333333333333; stroke-dasharray: 7.0,7.0;"/><polygon fill="#A80036" points="177.2031,531.5635,176.9506,520.2812,174.7597,526.3815,168.6594,524.1907,177.2031,531.5635" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><!--MD5=[083e1295c3ae3ed534c5c865ae756d63]
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+package presentacion {}
+package seguridad {}
+package servicios {}
+package dominio {}
+package persistencia {}
+presentacion ..> seguridad
+presentacion ..> servicios
+seguridad ..> persistencia
+servicios ..> seguridad
+servicios ..> dominio
+servicios ..> persistencia
+persistencia ..> dominio
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

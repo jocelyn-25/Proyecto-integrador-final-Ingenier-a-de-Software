@@ -1,0 +1,21 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+start
+:Capturar credenciales;
+if (¿Válidas?) then (sí)
+ :Elegir consulta;
+ if (¿Tiene permiso?) then (sí)
+  if (¿Hay datos?) then (sí)
+   :Mostrar resultado;
+  else (no)
+   :Avisar que no hay datos;
+  endif
+ else (no)
+  :Denegar acceso;
+ endif
+else (no)
+ :Mostrar error genérico;
+endif
+stop
+@enduml

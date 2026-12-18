@@ -1,0 +1,16 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+package presentacion {}
+package seguridad {}
+package servicios {}
+package dominio {}
+package persistencia {}
+presentacion ..> seguridad
+presentacion ..> servicios
+seguridad ..> persistencia
+servicios ..> seguridad
+servicios ..> dominio
+servicios ..> persistencia
+persistencia ..> dominio
+@enduml

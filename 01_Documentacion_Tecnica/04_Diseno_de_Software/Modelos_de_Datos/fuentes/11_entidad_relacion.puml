@@ -1,0 +1,31 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+hide circle
+entity USUARIO {
+ *id <<PK>>
+ nombre
+ rol
+ sal
+ hash
+}
+entity ALUMNO {
+ *matricula <<PK,FK>>
+ estatus
+}
+entity MATERIA {
+ *clave <<PK>>
+ nombre
+ periodo
+ docente <<FK>>
+}
+entity INSCRIPCION {
+ *matricula <<PK,FK>>
+ *clave <<PK,FK>>
+ calificacion
+}
+USUARIO ||--o| ALUMNO
+USUARIO ||--o{ MATERIA
+ALUMNO ||--o{ INSCRIPCION
+MATERIA ||--o{ INSCRIPCION
+@enduml

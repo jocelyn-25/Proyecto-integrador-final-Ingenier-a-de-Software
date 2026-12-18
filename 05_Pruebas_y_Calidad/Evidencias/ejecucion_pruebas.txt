@@ -1,0 +1,14 @@
+Ejecución local al reorganizar (JDK 21, --release 17), no en GitHub Actions
+
+OK    CP-01 acceso válido e inválido
+OK    CP-02 un alumno no ve datos de otro
+OK    CP-02b el docente no usa consultas de alumno
+OK    CP-03 estatus
+OK    CP-04 materias
+OK    CP-05 promedio
+OK    CP-05b sin promedio
+OK    CP-05c alumno inexistente
+OK    CP-06 grupos del docente
+OK    CP-07 cambio persistente
+OK    CP-07b rechaza calificación 11
+11 correctas, 0 fallidas

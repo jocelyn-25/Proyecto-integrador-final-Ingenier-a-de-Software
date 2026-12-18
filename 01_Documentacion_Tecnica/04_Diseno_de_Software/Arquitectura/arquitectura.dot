@@ -1,0 +1,1 @@
+digraph G{rankdir=TB;node[shape=box,fontname="Arial",style=rounded];edge[fontname="Arial",fontsize=10];P[label="Presentación\n(menús de consola)"];S[label="Seguridad\n(sesión y permisos)"];N[label="Servicios\n(consultas y mantenimiento)"];M[label="Dominio\n(entidades y reglas)"];R[label="Repositorios\n(interfaces)"];A[label="Archivos CSV",shape=folder];P->S->N;N->M;N->R;R->A;}

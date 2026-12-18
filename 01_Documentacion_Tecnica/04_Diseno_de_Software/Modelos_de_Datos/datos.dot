@@ -1,0 +1,1 @@
+digraph G{rankdir=LR;node[shape=record,fontname="Arial"];U[label="Usuario|id\lnombre\lrol\lsal\lhash\l"];A[label="Alumno|matricula\lestatus\l"];M[label="Materia|clave\lnombre\lperiodo\ldocente\l"];I[label="Inscripcion|calificacion\l"];U->A[label="1 a 0..1"];U->M[label="docente 1 a *"];A->I[label="1 a *"];M->I[label="1 a *"];}

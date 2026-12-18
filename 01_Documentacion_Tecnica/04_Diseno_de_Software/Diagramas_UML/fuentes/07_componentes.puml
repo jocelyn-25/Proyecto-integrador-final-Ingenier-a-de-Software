@@ -1,0 +1,19 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+[Presentacion] as P
+[Seguridad] as S
+[Servicios] as N
+[Dominio] as M
+[Persistencia] as R
+() ConsultaAcademica as I
+() Repositorios as Q
+S ..> Q
+N - I
+P ..> I
+P ..> S
+N ..> S
+N ..> M
+R - Q
+N ..> Q
+@enduml

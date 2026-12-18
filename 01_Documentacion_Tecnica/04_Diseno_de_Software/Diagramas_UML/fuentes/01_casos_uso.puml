@@ -1,0 +1,29 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+left to right direction
+actor Alumno
+actor Docente
+actor Administrativo as Admin
+rectangle "Plataforma CUH" {
+ usecase "Iniciar sesión" as L
+ usecase "Consultar estatus" as E
+ usecase "Consultar materias" as M
+ usecase "Consultar promedio" as P
+ usecase "Consultar grupos" as G
+ usecase "Mantener información" as A
+}
+Alumno --> E
+Alumno --> M
+Alumno --> P
+Docente --> G
+Admin --> E
+Admin --> M
+Admin --> P
+Admin --> A
+E ..> L : <<include>>
+M ..> L : <<include>>
+P ..> L : <<include>>
+G ..> L : <<include>>
+A ..> L : <<include>>
+@enduml

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="362.0833px" preserveAspectRatio="none" style="width:321px;height:362px;" version="1.1" viewBox="0 0 321 362" width="321.9792px" zoomAndPan="magnify"><defs/><g><!--MD5=[939b711e11667b3478f2d616b22b0c7c]
+cluster Equipo Windows/Linux--><polygon fill="#FFFFFF" points="25.2083,38.9583,36.6667,27.5,296.7708,27.5,296.7708,336.875,285.3125,348.3333,25.2083,348.3333,25.2083,38.9583" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="285.3125" x2="295.625" y1="38.9583" y2="28.6458"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="25.2083" x2="285.3125" y1="38.9583" y2="38.9583"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="285.3125" x2="285.3125" y1="38.9583" y2="348.3333"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="184.4792" x="64.1667" y="57.9362">Equipo Windows/Linux</text><!--MD5=[b130fc04356d5c2013120843b7435224]
+cluster JVM (JDK 17)--><polygon fill="#FFFFFF" points="66.4583,93.9583,77.9167,82.5,255.5208,82.5,255.5208,181.0417,244.0625,192.5,66.4583,192.5,66.4583,93.9583" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="244.0625" x2="254.375" y1="93.9583" y2="83.6458"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="66.4583" x2="244.0625" y1="93.9583" y2="93.9583"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="244.0625" x2="244.0625" y1="93.9583" y2="192.5"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="101.9792" x="105.4167" y="112.9362">JVM (JDK 17)</text><!--MD5=[118f42602524ad482f02b27ef22fc383]
+entity D--><polygon fill="#FEFECE" points="99.6875,264.6875,152.3958,264.6875,160.4167,288.75,221.1458,288.75,221.1458,329.8612,99.6875,329.8612,99.6875,264.6875" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="99.6875" x2="160.4167" y1="288.75" y2="288.75"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" lengthAdjust="spacingAndGlyphs" textLength="87.0833" x="111.1458" y="312.3112">datos/*.csv</text><!--MD5=[a780fabac84ab8a9260c145dc4e4b10c]
+entity plataforma.jar--><rect fill="#FEFECE" height="45.764" style="stroke: #000000; stroke-width: 1.71875;" width="138.6458" x="91.0938" y="128.3333"/><polygon fill="#FEFECE" points="210.2604,134.0625,210.2604,150.1042,224.0104,150.1042,224.0104,140.9375,217.1354,134.0625,210.2604,134.0625" style="stroke: #000000; stroke-width: 1.71875;"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="217.1354" x2="217.1354" y1="134.0625" y2="140.9375"/><line style="stroke: #000000; stroke-width: 1.71875;" x1="224.0104" x2="217.1354" y1="140.9375" y2="140.9375"/><text fill="#000000" font-family="sans-serif" font-size="16.0417" lengthAdjust="spacingAndGlyphs" textLength="104.2708" x="102.5521" y="158.7695">plataforma.jar</text><!--MD5=[c2657ce858221110c93dcd5282918a24]
+link plataforma.jar to D--><path d="M160.4167,174.2354 C160.4167,196.5906 160.4167,231.7562 160.4167,258.5917 " fill="none" id="plataforma.jar-&gt;D" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><polygon fill="#A80036" points="160.4167,264.5271,165,254.2146,160.4167,258.7979,155.8333,254.2146,160.4167,264.5271" style="stroke: #A80036; stroke-width: 1.1458333333333333;"/><text fill="#000000" font-family="sans-serif" font-size="14.8958" lengthAdjust="spacingAndGlyphs" textLength="91.6667" x="161.5625" y="226.4095">lee y escribe</text><!--MD5=[16f4da2e8daa007970c323c4fcccb455]
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+node "Equipo Windows/Linux" {
+ node "JVM (JDK 17)" {
+  artifact plataforma.jar
+ }
+ folder "datos/*.csv" as D
+}
+plataforma.jar - -> D : lee y escribe
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

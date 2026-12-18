@@ -1,0 +1,14 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+top to bottom direction
+object Menu
+object ProxyConsultas
+object ServicioConsultas
+object RepositorioAlumnos
+object Alumno
+Menu --> ProxyConsultas : 1: consultarPromedio()
+ProxyConsultas --> ServicioConsultas : 2: consultarPromedio()
+ServicioConsultas --> RepositorioAlumnos : 3: buscar()
+ServicioConsultas --> Alumno : 4: calcularPromedio()
+@enduml

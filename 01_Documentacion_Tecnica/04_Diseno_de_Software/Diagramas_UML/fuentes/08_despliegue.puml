@@ -1,0 +1,11 @@
+@startuml
+skinparam dpi 110
+skinparam shadowing false
+node "Equipo Windows/Linux" {
+ node "JVM (JDK 17)" {
+  artifact plataforma.jar
+ }
+ folder "datos/*.csv" as D
+}
+plataforma.jar --> D : lee y escribe
+@enduml
